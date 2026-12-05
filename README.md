@@ -13,10 +13,23 @@ A React Native (Expo) mobile app for tracking income and expenses grouped by cat
 ## Screenshots
 
 ### Home Screen
-<img alt="Home screen showing grouped income and expense items" src="Screenshots/Home.png" height="240" />
+Top:
 
-### Summary Alert
-<img alt="Summary alert showing total income, total expenses, and surplus or deficit" src="Screenshots/Summary.png" height="240" />
+<img alt="Top Home Page.png" height="200" src="Screenshots/Top%20Home%20Page.png" width="100"/>
+
+Bottom:
+
+<img alt="Bottom Home Page.png" height="200" src="Screenshots/Bottom%20Home%20Page.png" width="100"/>
 
 ### Add / Edit Screen
-<img alt="Add or edit screen with type and category pickers" src="Screenshots/AddEdit.png" height="240" />
+Add Page:
+
+<img alt="Add Page.png" height="200" src="Screenshots/Add%20Page.png" width="100"/>
+
+Edit Page:
+
+<img alt="Edit Page.png" height="200" src="Screenshots/Edit%20Page.png" width="100"/>
+
+### Summary Alert Message
+
+<img alt="Alert Message for Summary.png" height="200" src="Screenshots/Alert%20Message%20for%20Summary.png" width="100"/>
